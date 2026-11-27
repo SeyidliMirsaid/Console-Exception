@@ -43,7 +43,6 @@ namespace Exceptions_06_12_25
             Console.WriteLine((DayOfWeek)1 + " enum " + DayOfWeek.Tuesday + " enum " + (int)DayOfWeek.Friday);
 
             // IO exception-lar
-
             try
             {
                 //int diveded = ten / zero;
@@ -55,7 +54,7 @@ namespace Exceptions_06_12_25
                 throw;
             }
 
-            //------------------------------------------------------------------------
+            //==========================================
 
             try
             {
